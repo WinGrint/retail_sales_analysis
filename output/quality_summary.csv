@@ -1,0 +1,2 @@
+﻿raw_rows,after_dedup_rows,duplicate_rows,missing_price_rows,missing_region_rows,negative_qty_rows,discount_anomaly_rows,clean_rows
+10000,9960,40,25,15,5,20,9895
